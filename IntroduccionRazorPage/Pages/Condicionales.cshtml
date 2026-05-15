@@ -1,0 +1,34 @@
+﻿@page
+@model IntroduccionRazorPage.Pages.CondicionalesModel
+@{
+    var calificacion = 8;
+} 
+<h3>Introducciones Condicionales</h3>
+<p>calificacion es de: @calificacion</p>
+@if (calificacion >= 8)
+{
+    <p>Tu estado es apropiado</p>
+}
+else
+{
+    <p> Tu estado es reprobado</p>    
+}
+<br/>
+
+<h3>Instrucciones condicionales Else-If</h3>
+@{
+    var precio = 25;
+}
+<p>El precio actual es de: @precio</p>
+@if (precio >= 30)
+{
+    <p>El precio es alto</p>
+}
+else if(precio > 20 && precio <30)
+{
+    <p>El precio es normal</p>
+}
+else
+{
+<p>El precio es bajo</p>
+}

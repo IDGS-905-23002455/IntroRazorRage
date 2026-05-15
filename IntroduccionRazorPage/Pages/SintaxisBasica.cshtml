@@ -1,0 +1,18 @@
+﻿@page
+@model IntroduccionRazorPage.Pages.SintaxisBasicaModel
+
+<!---Bloque Simple--->
+    @{
+        var nombre = "Paola";
+    }
+<!---Expresion en linea"--->
+        <p>El valor de la variable nombre es: @nombre</p>
+<!---!Bloque> con multiples Lineas--->
+    @{
+        var bienvenida = "Bienvenido a nuestro sitio!";
+        var diaSemana = DateTime.Now.DayOfWeek;
+        var mensajeBienvenida = bienvenida 
+        + "Aqui en León es:" + diaSemana;
+    }
+<p>El mensaje de Bienvenida es: @mensajeBienvenida</p>
+

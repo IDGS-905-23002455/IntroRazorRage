@@ -1,0 +1,53 @@
+﻿@page
+@model IntroduccionRazorPage.Pages.NumerosAleatoriosModel
+@{
+}
+
+<h3>Arreglo de Números Aleatorios</h3>
+
+<p>
+    <strong>Arreglo Aleatorio:</strong>
+</p>
+
+<p>
+    @foreach (var numero in Model.arreglo)
+    {
+        @numero <span> </span>
+    }
+</p>
+
+<br />
+
+<p>
+    <strong>Suma:</strong> @Model.suma
+</p>
+
+<p>
+    <strong>Promedio:</strong>
+    @Model.promedio.ToString("0.00")
+</p>
+
+<br />
+
+<p>
+    <strong>Arreglo Ordenado:</strong>
+</p>
+
+<p>
+    @foreach (var numero in Model.arregloOrdenado)
+    {
+        @numero <span> </span>
+    }
+</p>
+
+<br />
+
+<p>
+    <strong>Moda:</strong>
+    @Model.moda
+</p>
+
+<p>
+    <strong>Mediana:</strong>
+    @Model.mediana
+</p>

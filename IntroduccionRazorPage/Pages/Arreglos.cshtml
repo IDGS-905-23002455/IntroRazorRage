@@ -1,0 +1,25 @@
+﻿@page
+@model IntroduccionRazorPage.Pages.ArreglosModel
+@{
+    //Definiendo un arreglo de datos tipo :String
+    string[] nombres = { "Pao", "Aaron", "Hugo", "Carlos" };
+    //Obtenemos la posicion del nombre Aaron
+    int i = Array.IndexOf(nombres, "Aaron") + 1;
+    //Numero de posicion del Array
+    int len = nombres.Length;
+    //Obtenemos el nombre que esta en la segunda posicion
+    string nombre = nombres[2 - 1];
+}
+
+<h3>Lista de Nombres en el arreglo</h3>
+<ol>
+    @foreach (var n in nombres)
+    {
+        <li>@n</li>
+    }
+</ol>
+<p> El numero de personas en nombres es: @len</p>
+<p> La persona en la posicion 2 es: @nombre</p>
+<p> Aaron esta en la posicion es: @i</p>
+
+

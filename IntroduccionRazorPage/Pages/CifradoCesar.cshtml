@@ -1,0 +1,33 @@
+﻿@page
+@model IntroduccionRazorPage.Pages.CifradoCesarModel
+@{
+}
+
+<h3>Cifrado César</h3>
+
+<form method="post">
+
+    <p>
+        Mensaje:
+        <input type="text" asp-for="mensaje" style="width:300px" />
+    </p>
+
+    <p>
+        Número de posiciones (n):
+        <input type="number" asp-for="n" />
+    </p>
+
+    <p>
+        <input type="submit" value="Cifrar" />
+    </p>
+
+</form>
+
+@if (!string.IsNullOrEmpty(Model.resultado))
+{
+    <div>
+        <strong>Mensaje cifrado:</strong>
+        <br />
+        @Model.resultado
+    </div>
+}

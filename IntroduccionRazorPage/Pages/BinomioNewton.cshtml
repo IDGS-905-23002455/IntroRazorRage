@@ -1,0 +1,56 @@
+﻿@page
+@model IntroduccionRazorPage.Pages.BinomioNewtonModel
+@{
+}
+
+<h3>Evaluar Binomio</h3>
+
+<form method="post">
+
+    <p>
+        Valor de a:
+        <input type="number" asp-for="a" />
+    </p>
+
+    <p>
+        Valor de b:
+        <input type="number" asp-for="b" />
+    </p>
+
+    <p>
+        Valor de x:
+        <input type="number" asp-for="x" />
+    </p>
+
+    <p>
+        Valor de y:
+        <input type="number" asp-for="y" />
+    </p>
+
+    <p>
+        Valor de n:
+        <input type="number" asp-for="n" />
+    </p>
+
+    <p>
+        <input type="submit" value="Calcular" />
+    </p>
+
+</form>
+
+@if (Model.resultado != 0)
+{
+    <div>
+        <strong>Resultado: @Model.resultado</strong>
+
+        <br /><br />
+
+        <strong>Desarrollo:</strong>
+        <br />
+
+        @foreach (var paso in Model.pasos)
+        {
+            <p>@paso</p>
+        }
+    </div>
+}
